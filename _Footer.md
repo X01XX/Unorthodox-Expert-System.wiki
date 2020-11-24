@@ -4,7 +4,7 @@ Everyone knows that computers run on zeros and ones, or ons and offs.
 
 Less people clearly know that these representations are really abstractions from voltage thresholds in the underlying circuitry.
 
-Less people clearly know that the zeros and ones, or ons and offs, are the prefect, best, way to represent information, bar none.
+Less people clearly know that these representations are the prefect, best, way to represent information, bar none.
 
 So lets say we claim that the human mind does not run on zeros and ones abstracted from the neuronal circuitry of the brain.
 
