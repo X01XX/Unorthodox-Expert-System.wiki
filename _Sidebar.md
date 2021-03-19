@@ -1,1 +1,0 @@
-Karnaugh Maps have a bug, and there is a fix.  see the top of the file theory.html
