@@ -2,11 +2,11 @@ Welcome to the Unorthodox-Expert-System wiki!
 
 An Unorthodox Expert System based on an improved interpretation of the Karnaugh Map. Karnaugh Maps have a bug, and there is a fix, see the top of the file theory.html
 
-See the theory.html file for theory. There is extensive use of Boolean Algebra, which is supported by almost any programming language.
-
 Run under Rust, a command help screen will display.
 
 Simply pressing the Enter key and seeing what happens is all you need to do.
+
+There is extensive use of Boolean Algebra, which is supported by almost any programming language.
 
 The program is an expert of its own state, a series of bits. Various (canned) actions change the state and the program gets a progressively better understanding of what the actions do. The program seeks samples to improve its understanding.
 
