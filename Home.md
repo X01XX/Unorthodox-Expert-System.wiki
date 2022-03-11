@@ -4,13 +4,13 @@ An Unorthodox Expert System, an expert of its own state, no human intervention i
 
 A number of important processes can be run in parallel, without being slowed down by needing to change shared memory.
 
+There is extensive use of Boolean Algebra.
+
 Based on an improved interpretation of the Karnaugh Map. Karnaugh Maps have a bug, and there is a fix, see the top of the file theory.html
 
 Run under Rust, a command help screen will display.
 
 Simply pressing the Enter key and seeing what happens is all you need to do.
-
-There is extensive use of Boolean Algebra, which is supported by almost any programming language.
 
 The program state is a series of bits. Various (canned) actions change the state and the program gets a progressively better understanding of what the actions do. The program seeks samples to improve its understanding.
 
